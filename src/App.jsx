@@ -2,8 +2,7 @@ import React, { useState, useEffect } from 'react'
 import ProdutoCard from './components/ProdutoCard'
 
 const initialData = [
-  { id: 1, nome: 'Caminha Nuvem', preco: 129.9, descricao: 'Cama ultra macia para noites confortáveis.', imagem: '<scr />
-  <public></public>/imagens/caminha.svg' },
+  { id: 1, nome: 'Caminha Nuvem', preco: 129.9, descricao: 'Cama ultra macia para noites confortáveis.', imagem: '/imagens/caminha.svg' },
   { id: 2, nome: 'Brinquedo Squeaky', preco: 39.9, descricao: 'Brinquedo durável e divertido.', imagem: '/imagens/brinquedo.svg' },
   { id: 3, nome: 'Coleira Trend', preco: 59.9, descricao: 'Coleira estilosa e segura.', imagem: '/imagens/coleira.svg' }
 ]
